@@ -1,6 +1,6 @@
-import React from "react";
+//import React from "react";
 
-export function HeroBanner(): JSX.Element {
+export function HeroBanner() {
   return (
     <div className="relative isolate px-6 pt-14 lg:px-8">
       <div
@@ -25,7 +25,7 @@ export function HeroBanner(): JSX.Element {
         </div>
 
         <div className="text-center">
-          <h1 className="text-5xl font-semibold tracking-tight text-white sm:text-7xl">
+          <h1 className="text-5xl font-semibold tracking-tight text-white dark:bg-neutral-700 sm:text-7xl">
             Data to enrich your online business
           </h1>
 

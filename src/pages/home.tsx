@@ -1,11 +1,14 @@
-import { ButtonTheme } from "@/components";
-import { HeroBanner } from "@/components/common/heroBanner/hero-banner";
+//import { ButtonTheme } from "@/components";
+// eslint-disable-next-line no-restricted-imports
+//import { HeroBanner } from "@/components/common/heroBanner/hero-banner";
+import { ProductCard } from "@/components/common/productCard/product-card";
 
 const Home = () => {
   return (
     <>
-      <HeroBanner />
-  <ButtonTheme />
+    <ProductCard />
+      {/* <HeroBanner /> */}
+  {/* <ButtonTheme /> */}
     </>
 
   );
